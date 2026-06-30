@@ -1,0 +1,6 @@
+{
+  "name": "Clutch AI",
+  "description": "An intelligent execution partner that helps you start and finish your work. Don't Remember More. Finish More.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
